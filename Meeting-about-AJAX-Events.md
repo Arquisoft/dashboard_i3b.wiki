@@ -16,4 +16,4 @@ However, I noticed this would eventually turn into hard work in order to present
 
 ### Final agreement
 
-*We will use Server-Sent-Events for the logs as it will be only a string of data. Meanwhile we will use this approach for the updates part of the application.
+* We will use Server-Sent-Events for the logs as it will be only a string of data. Meanwhile we will use this approach for the updates part of the application.
