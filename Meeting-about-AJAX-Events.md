@@ -13,3 +13,7 @@ However, I noticed this would eventually turn into hard work in order to present
 * The test needed some functionality that wasn't implemented yet, so it resulted in expanding the Proposal model and the Database service to accommodate future development, as well as proposing phasing out the current model used for a Vote. Furthermore, a small helper method createMockDatabaseContent() was added to introduce some data on the testing database.
 
 * This approach allows to use controller mapping methods returning views instead of Emitters, which offers more flexibility on the front-end design.
+
+### Final agreement
+
+*We will use Server-Sent-Events for the logs as it will be only a string of data. Meanwhile we will use this approach for the updates part of the application.
